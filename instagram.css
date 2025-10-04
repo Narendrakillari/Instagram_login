@@ -1,0 +1,245 @@
+body{
+    font-family: 'Inter', 'Poppins', 'Roboto', sans-serif;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    color: white;
+    height: 100vh;
+    overflow: auto;
+    position: relative;
+    top: fixed;
+    overscroll-behavior-y: none;
+    overflow-x: hidden;
+    max-width: 100vw;
+    padding-bottom: 12rem;
+    padding-top: 0%;
+    
+}
+
+
+
+.left{
+    display: flex;
+    width: 50%;
+    padding: 2.4rem 1.2rem 2.4rem 1.2rem;
+    flex-direction: column;
+    
+    
+}
+
+.logo-img{
+    
+    margin: 0;
+    height :3rem;
+    width: auto;
+}
+
+.logo-img img{
+    position: static;
+    height: 8rem;
+    width: auto;
+
+}
+
+.post-img{
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-height: 50vh ;
+  width: 100%;
+}
+
+.post-img img {
+  max-width: 80vh;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.2;
+    font-weight: 200;
+    overflow: visible;
+    width: 100%;
+    font-size: 1.2rem;
+    line-height: 2.5;
+    padding: 0.8rem;
+}
+
+.second{
+    line-height: 0.8;
+    font-size: 2rem;
+    font-weight:400;
+    background: linear-gradient(to right, #ff5c00, #ff0069, #d300c5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    
+}
+
+.right{
+    background-color:#27303cf8;
+    display: flex;
+    min-height: 100vh;
+    width: 40%;
+    padding: 4rem 3rem 0 3rem;
+    flex-direction: column;
+}
+
+.right p{
+    font-weight: 600;
+    flex-direction: column;
+    line-height: 1.2;
+    justify-content: center;
+    width: 100%;
+    flex-direction: column;
+    line-height: 1.2;
+    /* margin:0 0 0.8rem 0 ; */
+}
+#username{
+    font-weight: 600;
+    background-color:#27303cf8;
+    width: auto;
+    height: fit-content;
+    margin: 0;
+    padding: 10px 16px;
+    margin: 0.8rem;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    line-height: 1.8rem;
+    border: solid #939fae59 2px;
+}
+
+#username:hover{
+    border: solid #95989ced 2px;
+}
+
+#password{
+    background-color:#27303cf8;
+    font-weight: 600;
+    width: auto;
+    height: fit-content;
+    padding: 10px 16px;
+    margin: 0.8rem;
+    border-radius: 0.8rem;
+    overflow: hidden;
+    line-height: 1.8rem;
+    border: solid #939fae59 2px;
+}
+
+
+#password:hover{
+    border: solid #95989ced 2px;
+}
+
+.btn1{
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    margin: 0.8rem;
+    border-radius: 1.5rem;
+    line-height: 1.2rem;
+    background-color: #0052b0;
+    border: solid #0064E0 2px;
+}
+
+.btn1:hover {
+    background-color: #0064E0;
+    cursor: pointer;
+}
+
+
+.btn2{
+    background-color:#27303cf8;
+    color: white;
+    font-weight: bold;
+    padding: 10px 16px;
+    margin: 0.8rem;
+    border-radius: 1.5rem;
+    line-height: 1.2rem;
+    border: solid #27303cf8 2px;
+}
+
+.btn2:hover{
+    background-color:#424445;
+}
+
+.btn3{
+    background-color:#27303cf8;
+    color: #0064E0;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    margin: 0.8rem;
+    border-radius: 1.5rem;
+    line-height: 1.2rem;
+    border: solid #0064E0 2px;
+}
+.btn3:hover{
+    background-color:#424445;
+}
+
+.right img{
+  margin-left: auto;
+  margin-right: auto;
+  width: 120px;
+}
+
+.bottom{
+    height: 15rem;
+    width: 100%;
+    display: flex;
+    background-color: black;
+    flex-direction: column;
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    align-items: stretch;
+    box-sizing: border-box;
+    transform: translateY(50%);
+    transition: transform 0.3s ease;
+    z-index: 1000; 
+}
+.bottom.hide {
+    transform: translateY(50%);
+}
+.bottom.show {
+    transform: translateY(0);
+}
+
+.links{
+    color: #737373;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    flex-direction: row;
+    text-align: center;
+    font-size: 12px;
+    padding: 20px;
+    align-self: auto;
+    margin: 0 12rem 0 12rem;
+}
+.links a{
+    font-size:110%;
+    font-weight: bold;
+    text-decoration: none;
+    color: inherit;
+   
+    
+}
+
+.links h5{
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
